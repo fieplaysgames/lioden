@@ -1,0 +1,160 @@
+  background: rgba(6, 27, 27, 0.70) !important;
+  color: var(--pale-mist) !important;
+  border-radius: 4px !important;
+}
+
+.right_odd {
+  background: rgba(16, 61, 55, 0.20) !important;
+}
+
+/* Decorative boxes / achievements / dynasty information */
+.feature {
+  background: rgba(16, 61, 55, 0.63) !important;
+  color: var(--pale-mist) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 7px !important;
+}
+
+div.left {
+  background: rgba(11, 41, 39, 0.9) !important;
+  color: var(--pale-mist) !important;
+  border: 1px solid rgba(99, 215, 197, 0.16) !important;
+  border-radius: 6px !important;
+}
+
+/* Energy, hunger, experience and other progress bars */
+.progress {
+  background: #041413 !important;
+  border: 1px solid rgba(99, 215, 197, 0.22) !important;
+  border-radius: 20px !important;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background: #238d75 !important;
+  border-radius: 20px !important;
+}
+
+.progress-bar-warning {
+  background: #5cc9bb !important;
+}
+
+.progress-bar-danger {
+  background: #a66b73 !important;
+}
+
+.progress-bar-success {
+  background: #238d75 !important;
+}
+
+.progress div {
+  color: #f0fffb !important;
+}
+
+/* Cave and beetle mound labels */
+.cave-grid,
+.mound-grid {
+  background: rgba(11, 41, 39, 0.96) !important;
+  color: #c9f7ee !important;
+  border: 1px solid rgba(99, 215, 197, 0.27) !important;
+  border-radius: 7px !important;
+}
+
+/* Comments */
+div#commentBox {
+  background: rgba(6, 27, 27, 0.90) !important;
+  color: var(--pale-mist) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 8px !important;
+}
+
+.comment {
+  background: rgba(16, 61, 55, 0.52) !important;
+  color: var(--pale-mist) !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(99, 215, 197, 0.16) !important;
+  border-radius: 5px !important;
+}
+
+.text-muted {
+  color: var(--muted) !important;
+}
+
+/* Alerts */
+.alert {
+  background: rgba(16, 61, 55, 0.96) !important;
+  color: #e5fff8 !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 7px !important;
+}
+
+.alert-success {
+  background: rgba(23, 107, 89, 0.92) !important;
+  color: #effffb !important;
+}
+
+.alert-warning,
+.alert-danger {
+  background: rgba(83, 48, 54, 0.94) !important;
+  color: #ffe8e9 !important;
+}
+
+/* Form fields and buttons */
+input,
+textarea,
+select,
+button.button,
+a.btn.btn-default.button {
+  background: #0b2927 !important;
+  color: var(--pale-mist) !important;
+  border: 1px solid rgba(99, 215, 197, 0.42) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+button.button:hover,
+a.btn.btn-default.button:hover {
+  background: #176b59 !important;
+  color: #ffffff !important;
+  border-color: var(--turquoise) !important;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #061b1b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #176b59;
+  border: 1px solid #63d7c5;
+  border-radius: 8px;
+}
+
+:root {
+  scrollbar-color: #176b59 #061b1b;
+  scrollbar-width: thin;
+}
+
+/* Small-screen adjustments */
+@media screen and (max-width: 600px) {
+  body {
+    background: linear-gradient(160deg, #061615 0%, #0a2825 55%, #061b1b 100%) fixed !important;
+  }
+
+  .container.main {
+    border-left: none !important;
+    border-right: none !important;
+    border-radius: 0 !important;
+  }
+
+  h1 {
+    font-size: 29px;
+    letter-spacing: 0.07em;
+  }
+}
