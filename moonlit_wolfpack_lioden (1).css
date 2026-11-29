@@ -1,0 +1,466 @@
+/* =====================================================================
+   MOONLIT WOLFPACK — LIODEN TERRITORY / MAIN PROFILE / CAVE THEME
+   Palette: deep pine, black-green, emerald, moonlit turquoise, silver mist
+
+   Install the stylesheet URL in:
+   1) Edit Details > Territory Description (use the <link> tag)
+   2) Each Cave's Cave CSS field (paste the URL only)
+
+   Built around Lioden's documented selectors. No external images needed.
+   ===================================================================== */
+
+:root {
+  --mw-night: #061211;
+  --mw-night-2: #091b19;
+  --mw-pine: #102b27;
+  --mw-pine-2: #153b34;
+  --mw-emerald: #1d6956;
+  --mw-emerald-bright: #2c9278;
+  --mw-turquoise: #75d8c5;
+  --mw-moon: #d5f4ec;
+  --mw-silver: #a9c9c2;
+  --mw-muted: #83a69e;
+  --mw-text: #e7f4ef;
+  --mw-line: rgba(117, 216, 197, .30);
+  --mw-panel: rgba(9, 29, 27, .94);
+  --mw-panel-soft: rgba(15, 48, 42, .88);
+}
+
+/* NIGHT SKY — subtle stars and moonlit mist, without an external image */
+body {
+  background:
+    radial-gradient(ellipse at 78% 5%, rgba(117, 216, 197, .19), transparent 25%),
+    radial-gradient(ellipse at 12% 30%, rgba(29, 105, 86, .23), transparent 32%),
+    radial-gradient(1px 1px at 24px 32px, rgba(213, 244, 236, .62) 48%, transparent 58%),
+    radial-gradient(1px 1px at 116px 84px, rgba(117, 216, 197, .50) 48%, transparent 58%),
+    radial-gradient(1.5px 1.5px at 174px 145px, rgba(213, 244, 236, .42) 48%, transparent 58%),
+    linear-gradient(155deg, #040d0d 0%, #0b2420 48%, #061514 100%) fixed !important;
+  background-size: auto, auto, 190px 190px, 230px 230px, 270px 270px, auto;
+  color: var(--mw-text) !important;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  line-height: 1.55;
+}
+
+/* Main frame and columns */
+.container.main {
+  background: rgba(4, 18, 17, .84) !important;
+  border: 1px solid var(--mw-line) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 16px 46px rgba(0, 0, 0, .48), 0 0 25px rgba(33, 128, 107, .10) !important;
+}
+.col-md-9 {
+  background: rgba(7, 27, 25, .22) !important;
+}
+
+/* Top account strip and main navigation */
+.topbar {
+  background: rgba(4, 17, 16, .98) !important;
+  color: var(--mw-moon) !important;
+  border: none !important;
+  border-bottom: 1px solid var(--mw-line) !important;
+  border-radius: 0 !important;
+}
+.topbar a,
+.topbar a:visited {
+  color: var(--mw-turquoise) !important;
+}
+.badge {
+  background: var(--mw-emerald) !important;
+  color: #f2fffb !important;
+  border: 1px solid var(--mw-turquoise) !important;
+}
+.navbar,
+.navbar-toggle {
+  background: linear-gradient(90deg, #081b19, #123b33 55%, #081b19) !important;
+  color: var(--mw-moon) !important;
+  border: none !important;
+  border-bottom: 1px solid var(--mw-line) !important;
+  border-radius: 0 !important;
+}
+.navbar li a {
+  color: var(--mw-text) !important;
+  letter-spacing: .035em;
+  transition: background .2s ease, color .2s ease;
+}
+.navbar li a:hover {
+  background: rgba(44, 146, 120, .35) !important;
+  color: #d4fff5 !important;
+}
+.navbar-collapse {
+  border-top: none !important;
+  box-shadow: none !important;
+}
+.breadcrumb {
+  background: rgba(12, 45, 39, .88) !important;
+  color: var(--mw-silver) !important;
+  border: 1px solid rgba(117, 216, 197, .20) !important;
+  border-radius: 8px !important;
+}
+.breadcrumb .active {
+  color: var(--mw-moon) !important;
+}
+
+/* Moonlit title and section headings */
+h1 {
+  color: var(--mw-moon) !important;
+  font-family: Georgia, "Palatino Linotype", serif !important;
+  font-size: 42px;
+  font-weight: normal;
+  letter-spacing: .10em;
+  line-height: 1.2;
+  text-align: center !important;
+  text-shadow: 0 0 15px rgba(117, 216, 197, .30), 0 3px 7px #000;
+}
+h1:before {
+  content: "☾  ";
+  color: var(--mw-turquoise);
+  font-size: .72em;
+}
+h1:after {
+  content: "  ✧";
+  color: var(--mw-turquoise);
+  font-size: .68em;
+}
+h2 {
+  color: #b9ebdf !important;
+  font-family: Georgia, "Palatino Linotype", serif !important;
+  font-weight: normal;
+  letter-spacing: .045em;
+}
+h3 {
+  color: var(--mw-moon) !important;
+  font-family: Georgia, "Palatino Linotype", serif !important;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: normal;
+  letter-spacing: .045em;
+  padding: 9px 13px;
+  background: linear-gradient(100deg, rgba(18, 59, 51, .96), rgba(9, 29, 27, .90));
+  border: 1px solid rgba(117, 216, 197, .24);
+  border-radius: 10px;
+  box-shadow: inset 0 1px rgba(255, 255, 255, .035), 0 5px 14px rgba(0, 0, 0, .18);
+}
+h3:before {
+  content: "✧  ";
+  color: var(--mw-turquoise);
+  font-size: .8em;
+}
+
+/* Links */
+a:link,
+a:visited {
+  color: #83e2d0 !important;
+  background: none !important;
+  text-decoration: none;
+}
+a:hover {
+  color: #e0fff8 !important;
+  text-decoration: none;
+  text-shadow: 0 0 8px rgba(117, 216, 197, .48);
+}
+
+/* Sidebar panels — layered like the reference layout */
+.panel {
+  background: linear-gradient(145deg, rgba(19, 54, 47, .97), rgba(7, 25, 23, .97)) !important;
+  color: var(--mw-text) !important;
+  border: 1px solid rgba(117, 216, 197, .28) !important;
+  border-radius: 13px !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .32), inset 0 1px rgba(255, 255, 255, .035) !important;
+}
+
+/* Tables and den information */
+.table {
+  background: rgba(5, 22, 21, .58) !important;
+  color: var(--mw-text) !important;
+  border: 1px solid rgba(117, 216, 197, .20) !important;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 11px !important;
+  overflow: hidden;
+}
+.top,
+.bottom,
+th {
+  background: linear-gradient(100deg, #174c40, #0d302b) !important;
+  color: var(--mw-moon) !important;
+  border: none !important;
+  border-bottom: 1px solid var(--mw-line) !important;
+}
+.table .left,
+.inner-table .left {
+  background: rgba(18, 59, 51, .82) !important;
+  color: var(--mw-silver) !important;
+  border-radius: 4px !important;
+}
+.inner-table .right {
+  background: rgba(5, 22, 21, .78) !important;
+  color: var(--mw-text) !important;
+  border-radius: 4px !important;
+}
+.right_odd {
+  background: rgba(19, 66, 57, .20) !important;
+}
+.feature {
+  background: linear-gradient(135deg, rgba(20, 70, 59, .85), rgba(7, 28, 26, .92)) !important;
+  color: var(--mw-text) !important;
+  border: 1px solid var(--mw-line) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 5px 16px rgba(0, 0, 0, .22);
+}
+div.left {
+  background: rgba(12, 42, 37, .93) !important;
+  color: var(--mw-text) !important;
+  border: 1px solid rgba(117, 216, 197, .16) !important;
+  border-radius: 8px !important;
+}
+
+/* Energy, impression, hunger and achievement bars */
+.progress {
+  background: #041211 !important;
+  color: var(--mw-moon) !important;
+  border: 1px solid rgba(117, 216, 197, .22) !important;
+  border-radius: 20px !important;
+  overflow: hidden;
+}
+.progress-bar {
+  background: linear-gradient(90deg, #17624f, #42b99c) !important;
+  border-radius: 20px !important;
+}
+.progress-bar-warning {
+  background: linear-gradient(90deg, #287d72, #82dfce) !important;
+  color: #f2fffb !important;
+}
+.progress-bar-danger {
+  background: linear-gradient(90deg, #76505c, #b27a86) !important;
+  color: #fff4f5 !important;
+}
+.progress-bar-success {
+  background: linear-gradient(90deg, #17624f, #42b99c) !important;
+  color: #f2fffb !important;
+}
+.progress div {
+  color: #f2fffb !important;
+}
+
+/* CAVE AND MOUND CARDS — forest-glass frames with moon motifs */
+.cave-grid,
+.mound-grid {
+  position: relative;
+  background:
+    radial-gradient(circle at 82% 16%, rgba(117, 216, 197, .16), transparent 28%),
+    linear-gradient(145deg, rgba(20, 65, 56, .98), rgba(5, 22, 21, .98)) !important;
+  color: var(--mw-moon) !important;
+  border: 1px solid rgba(117, 216, 197, .42) !important;
+  border-radius: 13px !important;
+  box-shadow: 0 7px 18px rgba(0, 0, 0, .34), inset 0 1px rgba(255, 255, 255, .06);
+  overflow: hidden;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.cave-grid:after {
+  content: "☾";
+  position: absolute;
+  top: 7px;
+  right: 12px;
+  z-index: 3;
+  color: rgba(213, 244, 236, .94);
+  font-family: Georgia, serif;
+  font-size: 25px;
+  line-height: 1;
+  text-shadow: 0 0 10px rgba(117, 216, 197, .8), 0 2px 4px #000;
+  pointer-events: none;
+}
+.mound-grid:after {
+  content: "✧";
+  position: absolute;
+  top: 7px;
+  right: 12px;
+  z-index: 3;
+  color: rgba(213, 244, 236, .94);
+  font-size: 23px;
+  text-shadow: 0 0 10px rgba(117, 216, 197, .8), 0 2px 4px #000;
+  pointer-events: none;
+}
+.cave-grid:hover,
+.mound-grid:hover {
+  transform: translateY(-3px);
+  border-color: rgba(167, 246, 230, .88) !important;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .42), 0 0 15px rgba(117, 216, 197, .14);
+}
+div.cave-grid > img {
+  border-radius: 9px 9px 4px 4px;
+  filter: brightness(.78) saturate(.82) hue-rotate(62deg);
+  transition: filter .2s ease;
+}
+.cave-grid:hover > img {
+  filter: brightness(.94) saturate(1.02) hue-rotate(62deg);
+}
+
+/* Cave interior / featured lion panel */
+.featured-lion {
+  background: linear-gradient(100deg, rgba(20, 70, 59, .94), rgba(7, 28, 26, .96)) !important;
+  color: var(--mw-moon) !important;
+  border: 1px solid var(--mw-line) !important;
+  border-radius: 10px !important;
+  padding: 7px;
+  margin: 0 auto;
+  max-width: 640px;
+  font-weight: bold;
+  font-size: 14px;
+}
+img[src*="cave/default"] {
+  border: 2px solid rgba(117, 216, 197, .52);
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, .42);
+}
+table#pride.table,
+table#pride.table a,
+table#pride.table a:visited {
+  color: var(--mw-text) !important;
+}
+table#pride.table .xsmall {
+  font-size: 12px !important;
+}
+
+/* Comments */
+div#commentBox {
+  background: rgba(5, 22, 21, .94) !important;
+  color: var(--mw-text) !important;
+  border: 1px solid var(--mw-line) !important;
+  border-radius: 12px !important;
+}
+.comment {
+  background: rgba(17, 57, 49, .58) !important;
+  color: var(--mw-text) !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(117, 216, 197, .17) !important;
+  border-radius: 7px !important;
+}
+.text-muted {
+  color: var(--mw-muted) !important;
+}
+
+/* Chat panels */
+.s-chat-message:nth-child(even) {
+  background: rgba(8, 31, 28, .95) !important;
+  border: none !important;
+}
+.s-chat-message:nth-child(odd) {
+  background: rgba(18, 58, 50, .95) !important;
+}
+.s-chat-message__pinned {
+  background: rgba(29, 105, 86, .95) !important;
+  color: var(--mw-moon) !important;
+  border: 1px solid var(--mw-line) !important;
+}
+.s-chat-message_timestamp {
+  color: var(--mw-muted) !important;
+}
+#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+  background-color: rgba(35, 113, 96, .96) !important;
+  border-left: 5px solid var(--mw-turquoise) !important;
+  color: var(--mw-moon) !important;
+  border-top-right-radius: 7px !important;
+  border-bottom-right-radius: 7px !important;
+}
+.s-chat-message.s-chat-message_mention a,
+.s-chat-message.s-chat-message_mention a:visited {
+  color: var(--mw-moon) !important;
+}
+div#chatMessageContainer {
+  border: 1px solid var(--mw-line) !important;
+}
+button#label_currentChannel,
+.s-chat-sidebar #fraChatChannelMenu,
+button.channelSwitcher,
+button.channelSwitcher.active {
+  background: #103b33 !important;
+  color: var(--mw-moon) !important;
+  border: 1px solid var(--mw-line) !important;
+  border-radius: 7px !important;
+  box-shadow: none !important;
+}
+#fra_chatContainer .channelMenu .channelSwitcher:hover {
+  background: #1b705b !important;
+}
+div#lblCharacterCounter {
+  color: var(--mw-silver) !important;
+}
+html.nolayout {
+  background: none !important;
+}
+div.emoteList.active {
+  background: #0b2622 !important;
+  border: 1px solid var(--mw-line) !important;
+  box-shadow: none !important;
+}
+div.emoteList.active:before {
+  background: #0b2622 !important;
+  border-top: none !important;
+  border: 1px solid var(--mw-line) !important;
+}
+
+/* Inputs and buttons */
+input,
+textarea,
+select,
+button.button,
+a.btn.btn-default.button {
+  background: #0b2925 !important;
+  color: var(--mw-text) !important;
+  border: 1px solid rgba(117, 216, 197, .42) !important;
+  border-radius: 7px !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+button.button:hover,
+a.btn.btn-default.button:hover {
+  background: #1a6b57 !important;
+  color: #fff !important;
+  border-color: var(--mw-turquoise) !important;
+}
+
+/* Softer page footer and scrollbar */
+.footer a:link,
+.footer a:visited,
+.footer a:active,
+td.bottom a,
+th a {
+  border-bottom: none !important;
+}
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #061412;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a6a58;
+  border: 1px solid #75d8c5;
+  border-radius: 10px;
+}
+:root {
+  scrollbar-color: #1a6a58 #061412;
+  scrollbar-width: thin;
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+  body {
+    background:
+      radial-gradient(ellipse at 80% 5%, rgba(117, 216, 197, .15), transparent 28%),
+      linear-gradient(160deg, #061211 0%, #0b2420 55%, #061514 100%) fixed !important;
+  }
+  .container.main {
+    border-left: none !important;
+    border-right: none !important;
+    border-radius: 0 !important;
+  }
+  h1 {
+    font-size: 29px;
+    letter-spacing: .06em;
+  }
+  h3 {
+    font-size: 18px;
+  }
+}
